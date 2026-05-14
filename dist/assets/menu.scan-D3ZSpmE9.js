@@ -1,0 +1,1 @@
+import{j as o}from"./index-Q2NMnw6F.js";import{M as r}from"./MenuPage-BquDsPeQ.js";import"./store-BAlfhxYz.js";import"./flame-B-1zsRtd.js";import"./plus-CaktBzcv.js";function i(){return o.jsx(r,{scanMode:!0})}export{i as component};
